@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;600&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-adsense-account" content="ca-pub-5264382642892720">
+<title>MHT-CET Normalization 2026 Explained — How Your Percentile Is Actually Calculated</title>
+<meta name="description" content="How does MHT-CET normalization work? Complete explanation of how raw marks become percentile scores across multiple exam sessions — with real examples, the official formula, and what it means for you.">
+<link rel="canonical" href="https://predictcollege.in/blog/mhtcet-normalization-explained/">
+<meta property="og:title" content="MHT-CET Normalization 2026 Explained — How Your Percentile Is Actually Calculated">
+<meta property="og:description" content="MHT-CET normalization explained simply — how the CET Cell converts marks from different exam sessions into a fair percentile, with worked examples and what affects your final score.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://predictcollege.in/blog/mhtcet-normalization-explained/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="https://predictcollege.in/images/favicon.ico" type="image/x-icon">
+<link rel="icon" href="https://predictcollege.in/images/favicon-48x48.png" type="image/png" sizes="48x48">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MHT-CET Normalization 2026 Explained — How Your Percentile Is Actually Calculated",
+  "description": "Complete explanation of MHT-CET normalization — how the CET Cell converts marks from different exam sessions into a fair percentile, with examples.",
+  "author": {"@type": "Person", "name": "Pushpak Patil"},
+  "publisher": {"@type": "Organization", "name": "PredictCollege.in", "logo": {"@type": "ImageObject", "url": "https://predictcollege.in/images/logo.png"}},
+  "datePublished": "2026-04-25",
+  "dateModified": "2026-04-25",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://predictcollege.in/blog/mhtcet-normalization-explained/"}
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f8f9fa;color:#1a1a2e;line-height:1.7}
+.wrap{max-width:800px;margin:0 auto;padding:32px 20px}
+.back{display:inline-block;margin-bottom:24px;color:#d4450c;text-decoration:none;font-weight:600;font-size:15px}
+.back:hover{text-decoration:underline}
+h1{font-size:28px;margin-bottom:8px;color:#1a1a2e;line-height:1.3}
+.meta{font-size:13px;color:#888;display:block;margin-bottom:24px}
+h2{font-size:20px;margin:32px 0 12px;color:#1a1a2e;border-left:4px solid #d4450c;padding-left:12px}
+h3{font-size:17px;margin:18px 0 8px;color:#333}
+p{margin-bottom:14px;font-size:15px}
+ul,ol{margin:0 0 14px 24px}
+li{margin-bottom:8px;font-size:15px}
+a{color:#d4450c}
+strong{color:#1a1a2e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th{background:#fff3ed;padding:10px 12px;text-align:left;border:1px solid #f0ddd5;font-weight:700;color:#1a1a2e}
+td{padding:10px 12px;border:1px solid #eee;vertical-align:top}
+tr:nth-child(even) td{background:#fafafa}
+.formula-box{background:#1a1a2e;border-radius:14px;padding:20px 24px;margin:20px 0;color:#fff;text-align:center}
+.formula-box .formula{font-size:17px;font-family:monospace;line-height:2;color:#f97316}
+.formula-box .label{font-size:13px;color:rgba(255,255,255,.7);margin-top:8px}
+.example-box{background:#fff;border:1px solid #eee;border-radius:12px;padding:18px 20px;margin:14px 0}
+.example-box h3{margin:0 0 12px;font-size:15px;color:#1a1a2e;font-weight:700}
+.example-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}
+.ex-card{border-radius:10px;padding:12px 14px}
+.ex-card.hard{background:#fff8f5;border:1px solid #fed7aa}
+.ex-card.easy{background:#f0f4ff;border:1px solid #bfdbfe}
+.ex-card h4{font-size:13px;font-weight:700;margin:0 0 8px}
+.ex-card.hard h4{color:#d4450c}
+.ex-card.easy h4{color:#3b5bdb}
+.ex-card p{font-size:13px;margin:0;color:#333;line-height:1.7}
+.ex-card .result{font-size:15px;font-weight:800;margin-top:8px;padding-top:8px;border-top:1px solid rgba(0,0,0,.1)}
+.ex-card.hard .result{color:#d4450c}
+.ex-card.easy .result{color:#3b5bdb}
+.step-list{counter-reset:steps;list-style:none;padding:0;margin:0 0 16px}
+.step-list li{counter-increment:steps;display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}
+.step-list li::before{content:counter(steps);width:30px;height:30px;border-radius:50%;background:#d4450c;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.step-list li .text h4{font-size:15px;margin:0 0 4px;color:#1a1a2e}
+.step-list li .text p{font-size:14px;margin:0;color:#444;line-height:1.6}
+.myth-item{background:#fff;border-radius:10px;padding:14px 16px;margin:10px 0;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:flex-start;border:1px solid #eee}
+.myth-label{background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;text-transform:uppercase;white-space:nowrap;margin-top:2px}
+.myth-item h3{font-size:14px;margin:0 0 4px;color:#1a1a2e}
+.myth-item p{font-size:13px;margin:0;color:#444;line-height:1.6}
+.tip-box{background:#f0faf0;border-left:4px solid #2e7d32;border-radius:0 10px 10px 0;padding:14px 18px;margin:20px 0}
+.tip-box p{margin:0;font-size:14px}
+.info-box{background:#f0f4ff;border-left:4px solid #3b5bdb;border-radius:0 10px 10px 0;padding:14px 18px;margin:20px 0}
+.info-box p{margin:0;font-size:14px}
+.faq-item{border:1px solid #eee;border-radius:10px;padding:16px 18px;margin-bottom:10px;background:#fff}
+.faq-item h3{font-size:15px;margin:0 0 8px;color:#1a1a2e}
+.faq-item p{font-size:14px;margin:0;color:#444}
+.tags{margin-bottom:16px}
+.tag{display:inline-block;background:#fff3ed;color:#d4450c;font-size:12px;padding:4px 10px;border-radius:20px;margin:0 6px 6px 0;font-weight:600}
+.related{background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;margin-top:32px}
+.related h3{margin:0 0 12px;font-size:16px;color:#1a1a2e}
+.related a{display:block;padding:7px 0;font-size:14px;border-bottom:1px solid #f5f5f5;color:#d4450c;text-decoration:none}
+.related a:last-child{border-bottom:none}
+.author-box{display:flex;align-items:center;gap:16px;padding:20px;margin:32px 0;background:#fff;border:1px solid #eee;border-radius:14px}
+.author-avatar{width:56px;height:56px;border-radius:50%;background:#d4450c;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;flex-shrink:0}
+.author-info .author-label{font-size:11px;color:#d4450c;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
+.author-info .author-name{font-weight:700;font-size:15px;color:#1a1a2e;margin-bottom:4px}
+.author-info p{font-size:13px;color:#666;margin:0}
+/* ── FOOTER ── */
+.site-footer{
+  background:var(--surface,#fff);
+  border-top:1px solid var(--border,#eee);
+  padding:40px 20px;
+}
+.footer-inner{
+  max-width:1100px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:28px;
+}
+.footer-brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.footer-brand img{
+  height:38px;
+}
+.footer-tagline{
+  font-size:12px;
+  color:var(--muted,#888);
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.footer-title{
+  font-size:13px;
+  font-weight:700;
+  margin-bottom:6px;
+}
+.footer-col a{
+  font-size:12.5px;
+  color:var(--muted,#888);
+  text-decoration:none;
+  transition:color .2s;
+}
+.footer-col a:hover{
+  color:var(--accent,#d4450c);
+}
+.footer-social{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.social-link{
+  font-size:13px;
+  font-weight:600;
+  padding:7px 16px;
+  border:1px solid var(--border,#eee);
+  border-radius:50px;
+  text-decoration:none;
+  color:var(--muted,#888);
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  transition:color .2s,border-color .2s,background .2s,transform .15s;
+}
+.social-link:hover{ transform:translateY(-1px); }
+.social-link[aria-label*="Instagram"]:hover{
+  color:#e1306c;border-color:#e1306c;
+  background:rgba(225,48,108,.07);
+}
+.social-link[aria-label*="YouTube"]:hover{
+  color:#ff0000;border-color:#ff0000;
+  background:rgba(255,0,0,.07);
+}
+.social-icon{ width:18px;height:18px;flex-shrink:0; }
+.footer-bottom{
+  border-top:1px solid var(--border,#eee);
+  padding-top:16px;
+  font-size:12px;
+  color:var(--muted2,#aaa);
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+@media(max-width:768px){
+  .footer-grid{ grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:480px){
+  .footer-grid{ grid-template-columns:1fr; }
+}
+hr{border:none;border-top:1px solid #eee;margin:28px 0}
+@media(max-width:520px){.example-row{grid-template-columns:1fr}.myth-item{grid-template-columns:1fr}.author-box{flex-direction:column;text-align:center;gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="/blog/" class="back">← Back to Blogs</a>
+  <div class="tags">
+    <span class="tag">MHT-CET Normalization 2026</span>
+    <span class="tag">How Percentile Is Calculated</span>
+    <span class="tag">Marks vs Percentile Explained</span>
+  </div>
+
+  <h1>MHT-CET Normalization 2026 Explained — How Your Percentile Is Actually Calculated</h1>
+  <span class="meta">By Pushpak Patil &nbsp;·&nbsp; Updated: April 25, 2026 &nbsp;·&nbsp; 11 min read</span>
+
+  <p>Every year after MHT-CET results, thousands of students are baffled by the same situation: their friend scored <strong>95 marks</strong> and got <strong>90 percentile</strong>. They also scored 95 marks — and got <strong>86 percentile</strong>. Same score, different percentile. How is this possible?</p>
+
+  <p>The answer is <strong>normalization</strong> — the statistical process the State CET Cell uses to convert raw marks into percentile scores that are fair across all students, regardless of which exam session they appeared in. This guide explains exactly how it works, with real examples, why it's necessary, and what it means for your admission.</p>
+
+  <hr>
+
+  <h2>Why Normalization Exists: The Core Problem</h2>
+
+  <p>MHT-CET is not a single exam. In 2025, the exam was conducted across <strong>multiple days and multiple sessions per day</strong> — typically morning and afternoon slots over 7–10 days. This means:</p>
+
+  <ul>
+    <li>Different students get different question papers</li>
+    <li>Different question papers have different difficulty levels</li>
+    <li>A student who got an easy paper may score 95 marks with less effort than a student who scored 95 in a hard paper</li>
+    <li>Without normalization, these two students would be ranked equally — which is unfair to the student who faced a harder paper</li>
+  </ul>
+
+  <p>Normalization solves this by converting everyone's raw marks into a <strong>percentile score</strong> that reflects their performance relative to all other students who took the same session. The result is a number that is directly comparable across sessions, regardless of how hard or easy any particular paper was.</p>
+
+  <hr>
+
+  <h2>The Official Normalization Method Used by MHT-CET</h2>
+
+  <p>The State Common Entrance Test Cell uses a <strong>percentile-based normalization method</strong>. The official formula for calculating your percentile is:</p>
+
+  <div class="formula-box">
+    <div class="formula">
+      Percentile = ( Total candidates in session with raw score ≤ your score ) × 100<br>
+      ──────────────────────────────────────────────────────────────<br>
+      Total candidates who appeared in that session
+    </div>
+    <div class="label">Source: Maharashtra State CET Cell normalization methodology</div>
+  </div>
+
+  <p>This formula calculates your percentile <strong>within your specific session first</strong> — not against all 6 lakh students simultaneously. Your session percentile is then used to determine your position in the overall merit list.</p>
+
+  <p>After calculating session-wise percentiles, the CET Cell compiles a <strong>Combined Merit List (CML)</strong> by ranking all students from all sessions together based on their percentile scores. Students with the same percentile are further differentiated by tie-breaking rules.</p>
+
+  <hr>
+
+  <h2>Step-by-Step: How Your Percentile Is Calculated</h2>
+
+  <ol class="step-list">
+    <li>
+      <div class="text">
+        <h4>Your raw marks are recorded</h4>
+        <p>After your exam, the computer-based system records your exact raw marks out of 200 — each correct answer in Maths gives 2 marks, each in Physics/Chemistry gives 1 mark. No negative marking.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <h4>All raw marks within your session are ranked</h4>
+        <p>The CET Cell takes every student who appeared in your specific exam slot (say, Session 3, Day 5) and ranks them by raw marks from highest to lowest. This session pool typically contains 30,000–60,000 students.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <h4>Your session percentile is calculated using the formula above</h4>
+        <p>They count how many students in your session scored equal to or below you, divide by total session candidates, and multiply by 100. If 52,000 students appeared in your session and 46,000 scored ≤ 95 marks, your session percentile is (46,000/52,000)×100 = 88.46 percentile.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <h4>This process repeats for every session independently</h4>
+        <p>A student in a different session who also scored 95 marks may have a session percentile of 91.2 if that session had a harder paper — meaning only 91.2% of their session scored ≤ 95. Or 84.8 if their session was easier.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <h4>All session percentiles are combined into one merit list</h4>
+        <p>The final CML ranks all students from all sessions together by their session percentile. A student from Session 3 with 88.46 percentile and a student from Session 7 with 88.46 percentile are treated as equal in merit and ranked by tie-breaking criteria.</p>
+      </div>
+    </li>
+  </ol>
+
+  <hr>
+
+  <h2>Real Example: Same Marks, Different Percentile</h2>
+
+  <div class="example-box">
+    <h3>Scenario: Two students both score 95 marks out of 200</h3>
+    <div class="example-row">
+      <div class="ex-card hard">
+        <h4>🔴 Student A — Hard Shift (Morning, Day 3)</h4>
+        <p>Session size: 48,000 students<br>
+        Students scoring ≤ 95 marks: 44,000<br>
+        Calculation: (44,000 ÷ 48,000) × 100</p>
+        <div class="result">Session Percentile = 91.67</div>
+      </div>
+      <div class="ex-card easy">
+        <h4>🔵 Student B — Easy Shift (Afternoon, Day 7)</h4>
+        <p>Session size: 51,000 students<br>
+        Students scoring ≤ 95 marks: 42,000<br>
+        Calculation: (42,000 ÷ 51,000) × 100</p>
+        <div class="result">Session Percentile = 82.35</div>
+      </div>
+    </div>
+    <p style="font-size:14px;color:#555;margin-top:12px;margin-bottom:0">Same raw marks. <strong>9.3 percentile points difference</strong> — purely because of the session difficulty. Student A's percentile is higher not because they performed better absolutely, but because their relative performance within a harder session was stronger.</p>
+  </div>
+
+  <hr>
+
+  <h2>What "Normalization" Actually Normalizes</h2>
+
+  <p>A common misconception is that normalization adjusts your raw marks — it doesn't. Your raw marks of 95 remain 95. What normalization does is convert that raw mark into a <strong>relative rank within your session</strong>, expressed as a percentile. This percentile is then used for all comparison and merit listing purposes.</p>
+
+  <p>The normalization removes the advantage or disadvantage of getting a particular session's paper. It doesn't remove the advantage of being more prepared — a student who genuinely knows more will still score higher within any session, and their session percentile will reflect that.</p>
+
+  <div class="info-box">
+    <p>📐 <strong>The key insight:</strong> Your percentile is not a measure of "what percentage of questions you got right" — it's a measure of "what percentage of students in your session you outperformed." A percentile of 85 means you performed better than 85% of the students who took the exam in your specific session.</p>
+  </div>
+
+  <hr>
+
+  <h2>How Session Assignment Works</h2>
+
+  <p>Students do not choose which session they appear in. The State CET Cell assigns sessions based on:</p>
+
+  <ul>
+    <li>Your preferred exam center and date (from your application form)</li>
+    <li>Available seat capacity at exam centers</li>
+    <li>Operational scheduling by the CET Cell</li>
+  </ul>
+
+  <p>This means you have no control over whether you get an easy or hard session. The normalization process accounts for exactly this — ensuring students aren't penalised for circumstances outside their control.</p>
+
+  <p>However, you should know that the CET Cell designs all sessions to have equivalent average difficulty. The variation that exists is unavoidable with human-set question papers — some sets are marginally harder than others even with careful design. Normalization corrects for this residual variation.</p>
+
+  <hr>
+
+  <h2>Tie-Breaking: When Two Students Have the Same Percentile</h2>
+
+  <p>Because percentile is rounded to decimal places, multiple students can end up with identical percentile scores. The CET Cell uses a defined sequence of tie-breaking criteria:</p>
+
+  <table>
+    <tr>
+      <th>Priority</th>
+      <th>Criterion</th>
+      <th>Detail</th>
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>Higher marks in Mathematics</td>
+      <td>Student with more Maths marks gets higher rank</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>Higher marks in Physics</td>
+      <td>If Maths marks are also equal</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>Higher marks in Chemistry</td>
+      <td>If both Maths and Physics are equal</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>Older candidate (higher age)</td>
+      <td>If all subject marks are equal</td>
+    </tr>
+  </table>
+
+  <p>This tie-breaking sequence has a direct implication for your preparation strategy: <strong>Mathematics is the highest-priority tie-breaker</strong>. In a competitive percentile bracket where many students have similar overall scores, your Mathematics performance is the most important differentiator in your final CML rank.</p>
+
+  <hr>
+
+  <h2>Normalization Myths — Debunked</h2>
+
+  <div class="myth-item">
+    <span class="myth-label">Myth</span>
+    <div>
+      <h3>"A harder paper automatically gives a higher percentile"</h3>
+      <p>Not automatically. You get a higher percentile from a hard paper only if you performed better relative to your session peers than others who took easy papers performed relative to their peers. If everyone in your hard session also struggled equally, your relative position may not be better than someone in an easy session who also performed well relatively.</p>
+    </div>
+  </div>
+
+  <div class="myth-item">
+    <span class="myth-label">Myth</span>
+    <div>
+      <h3>"Normalization changes your raw marks"</h3>
+      <p>No. Your raw marks remain exactly as you scored. Normalization converts marks to percentile within session — it doesn't add or subtract from your raw score. The marks shown on your scorecard are your actual raw marks.</p>
+    </div>
+  </div>
+
+  <div class="myth-item">
+    <span class="myth-label">Myth</span>
+    <div>
+      <h3>"You should try to get a specific session date for advantage"</h3>
+      <p>This is not a meaningful strategy. You cannot know in advance which sessions will be harder or easier — the difficulty variation is unpredictable. More importantly, normalization specifically exists to remove this advantage. Focus on your preparation, not session gaming.</p>
+    </div>
+  </div>
+
+  <div class="myth-item">
+    <span class="myth-label">Myth</span>
+    <div>
+      <h3>"Your percentile = the percentage of questions you answered correctly"</h3>
+      <p>Completely wrong. Percentile is a relative measure — it tells you what fraction of students in your session you outperformed. If you scored 60% of marks (120/200) but 90% of students in your session scored below 120, your percentile is 90 — not 60. Percentile and percentage are entirely different measures.</p>
+    </div>
+  </div>
+
+  <hr>
+
+  <h2>Why Your Final Percentile Can Surprise You</h2>
+
+  <p>Because percentile depends on your performance relative to your session, and sessions vary slightly in difficulty, the relationship between raw marks and percentile is not perfectly predictable before results. Here's the range you might expect for a given marks range based on historical data:</p>
+
+  <table>
+    <tr>
+      <th>Raw Marks</th>
+      <th>Percentile (Easy Session)</th>
+      <th>Percentile (Moderate Session)</th>
+      <th>Percentile (Hard Session)</th>
+    </tr>
+    <tr>
+      <td>150+</td>
+      <td>98.8 – 99.3%ile</td>
+      <td>99.0 – 99.5%ile</td>
+      <td>99.2 – 99.8%ile</td>
+    </tr>
+    <tr>
+      <td>120 – 149</td>
+      <td>93 – 97%ile</td>
+      <td>95 – 98%ile</td>
+      <td>96 – 98.5%ile</td>
+    </tr>
+    <tr>
+      <td>100 – 119</td>
+      <td>84 – 91%ile</td>
+      <td>87 – 93%ile</td>
+      <td>90 – 95%ile</td>
+    </tr>
+    <tr>
+      <td>80 – 99</td>
+      <td>75 – 84%ile</td>
+      <td>78 – 87%ile</td>
+      <td>82 – 90%ile</td>
+    </tr>
+    <tr>
+      <td>60 – 79</td>
+      <td>62 – 76%ile</td>
+      <td>65 – 79%ile</td>
+      <td>68 – 83%ile</td>
+    </tr>
+  </table>
+
+  <p>The variation across sessions for a given marks range can be <strong>5 to 8 percentile points</strong> in either direction. This is why marks-to-percentile conversion charts are always approximate — they can only give you a range, not a precise prediction. Your exact percentile is determined by your session's actual score distribution, which is only known after results are declared.</p>
+
+  <hr>
+
+  <h2>Practical Implications for Your Preparation and CAP Planning</h2>
+
+  <p>Understanding normalization changes how you should think about preparation and CAP Round strategy in a few important ways:</p>
+
+  <h3>Don't Over-Rely on Pre-Result Percentile Estimates</h3>
+  <p>Any estimate of "90 marks = X percentile" is an approximation based on historical data. Your actual percentile depends on your session. Before building your CAP choice list, wait for the official result and use your <strong>actual declared percentile</strong> — not a marks-based estimate. This is the only number that matters for admission.</p>
+
+  <h3>Focus on Relative Performance, Not Absolute Marks</h3>
+  <p>During preparation, don't fixate on scoring exactly 100 or 120 marks. What matters is performing better than as many of your session peers as possible. Students who focus on building conceptual clarity and exam speed — rather than hitting specific mark targets — tend to do better under the pressure of the actual exam regardless of which session they get.</p>
+
+  <h3>Mathematics Performance Is Doubly Important</h3>
+  <p>Mathematics carries 100 of 200 marks AND is the first tie-breaker in the CML. This means your Mathematics score influences both your raw percentile and your rank among students with the same percentile. There is no smarter investment in MHT-CET preparation than strong Mathematics practice.</p>
+
+  <div class="tip-box">
+    <p>✅ Once your official MHT-CET result is declared, use the <a href="https://predictcollege.in/">PredictCollege.in college predictor</a> with your exact percentile and category. The predictor uses real CAP Round cutoff data — not estimates — to show you which colleges and branches are genuinely within reach.</p>
+  </div>
+
+  <hr>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <h3>Can I contest my percentile if I think normalization was unfair?</h3>
+    <p>The State CET Cell publishes the normalization methodology used for each exam cycle. If you believe there was an error in your marks (not the normalization methodology), you can apply for a revaluation or score verification during the designated window after results are declared. Challenging the normalization methodology itself is generally not possible through the standard process — it requires legal action in the High Court if you have grounds for dispute.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Does the normalization process differ for PCB and PCM students?</h3>
+    <p>MHT-CET is conducted separately for PCM (Physics, Chemistry, Mathematics — Engineering stream) and PCB (Physics, Chemistry, Biology — Pharmacy stream) tracks. Normalization is applied independently within each track. PCM and PCB students are not compared against each other in the normalization process since they appear for different papers.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>If I appear for both sessions (if rescheduling happens), which score is used?</h3>
+    <p>Students appear for MHT-CET only once in a cycle. If a session is cancelled due to technical issues or other circumstances, the CET Cell typically reschedules the affected students to a separate make-up session. In rescheduled cases, the score from the rescheduled session is the official score. Normalization accounts for the rescheduled session as a separate session in the process.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Is it possible for someone with lower raw marks to have a higher percentile than me?</h3>
+    <p>Yes — if they appeared in a harder session where fewer students scored high, their percentile within that session could be higher than your percentile in an easier session where more students scored high, even if your absolute raw marks are greater. This is precisely what normalization corrects for in the merit list — it ensures that session difficulty doesn't unfairly disadvantage or advantage candidates.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Does normalization affect the subject-wise scores shown on my scorecard?</h3>
+    <p>No. Your subject-wise raw marks (Maths: X, Physics: Y, Chemistry: Z) shown on your scorecard are your actual raw marks — normalization is not applied to subject scores, only to the final overall percentile computation. The marks shown are exactly what you scored.</p>
+  </div>
+
+  <hr>
+
+  <p>MHT-CET normalization is one of the fairest methods available for comparing students across multiple exam sessions. Understanding how it works removes the mystery from your percentile score and helps you interpret it correctly — both for managing expectations before results and for planning your CAP Round strategy after.</p>
+
+  <p>Your percentile is the only number that matters for admission. Once results are declared, use the <a href="https://predictcollege.in/">PredictCollege.in predictor</a> with that exact percentile to explore your realistic college options.</p>
+
+  <div class="author-box">
+    <div class="author-avatar">PP</div>
+    <div class="author-info">
+      <div class="author-label">Written by</div>
+      <div class="author-name">Pushpak Patil</div>
+      <p>Founder of PredictCollege.in. Engineering student and data analyst helping MHT-CET aspirants make smart, data-backed admission decisions using real CAP round cutoff data.</p>
+    </div>
+  </div>
+
+  <div class="related">
+    <h3>Related Articles</h3>
+    <a href="/calculator/">MHT-CET Marks vs Percentile 2026 — How Are Scores Calculated?</a>
+    <a href="/blog/mhtcet-2026-preparation-strategy/">MHT-CET 2026 Preparation Strategy — Complete Study Plan</a>
+    <a href="/blog/120-marks-percentile/">120 Marks in MHT CET 2026 — Percentile, Top Colleges & Strategy</a>
+    <a href="/blog/100-marks-percentile/">100 Marks in MHT CET 2026 — Percentile & College Options</a>
+    <a href="/blog/cap-round-process/">MHT-CET CAP Round 2026 — Complete Step-by-Step Guide</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="/images/logo.png" alt="PredictCollege Logo">
+      <div>
+        <strong>PredictCollege.in</strong>
+        <div class="footer-tagline">Free MHT-CET College Predictor — Real CAP Round Data</div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-title">Tools</div>
+        <a href="/">College Predictor</a>
+        <a href="/calculator/">Marks vs Percentile</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Guides</div>
+        <a href="/blog/">All Blogs</a>
+        <a href="/blog/mhtcet-2026-preparation-strategy/">Preparation Strategy</a>
+        <a href="/blog/branch-vs-college/">Branch Selection</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Colleges</div>
+        <a href="/blog/top-engineering-colleges-in-pune-2026/">Pune Colleges</a>
+        <a href="/blog/top-engineering-colleges-in-mumbai/">Mumbai Colleges</a>
+        <a href="/blog/top-engineering-colleges-in-nagpur/">Nagpur Colleges</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Company</div>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/mhtcetpredictor?igsh=OWpwb3g1eXB3Z3Mz" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://youtube.com/@mhtcet-predictor?si=CaPQwuSRI57oeoLM" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Subscribe on YouTube">
+        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none" fill="currentColor"/></svg>
+        <span>YouTube</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 PredictCollege.in — All rights reserved.</div>
+      <div class="footer-disclaimer">This is an independent tool. Not affiliated with DTE Maharashtra. Always verify with official sources.</div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

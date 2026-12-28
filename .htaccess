@@ -1,0 +1,38 @@
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Legacy routes that previously pointed to missing pages.
+  RewriteRule ^cutoffs/?$ /predictor/ [R=301,L]
+  RewriteRule ^colleges/?$ /predictor/ [R=301,L]
+  RewriteRule ^branches/?$ /blog/engineering-branch-selection-guide/ [R=301,L]
+  RewriteRule ^marks/?$ /calculator/ [R=301,L]
+
+  RewriteRule ^blog/mhtcet-preparation/?$ /blog/mhtcet-2026-preparation-strategy/ [R=301,L]
+  RewriteRule ^blog/mhtcet-preparation-strategy/?$ /blog/mhtcet-2026-preparation-strategy/ [R=301,L]
+  RewriteRule ^blog/branch-selection/?$ /blog/engineering-branch-selection-guide/ [R=301,L]
+  RewriteRule ^blog/tfws-scheme/?$ /blog/tfws-scheme-2026/ [R=301,L]
+  RewriteRule ^blog/marks-percentile/?$ /calculator/ [R=301,L]
+  RewriteRule ^blog/cap-rounds/?$ /blog/cap-round-process/ [R=301,L]
+  RewriteRule ^blog/65-percentile-colleges/?$ /blog/60-percentile-colleges/ [R=301,L]
+  RewriteRule ^blog/80-percentile-colleges/?$ /blog/80-percentile-mht-cet-2026-college-list/ [R=301,L]
+  RewriteRule ^blog/85-percentile-colleges/?$ /blog/80-percentile-mht-cet-2026-college-list/ [R=301,L]
+  RewriteRule ^blog/90-percentile-colleges/?$ /predictor/ [R=301,L]
+  RewriteRule ^blog/emerging-branches/?$ /blog/engineering-branch-selection-guide/ [R=301,L]
+  RewriteRule ^blog/best-emerging-engineering-branches/?$ /blog/highest-paying-engineering-branches/ [R=301,L]
+  RewriteRule ^blog/autonomous-colleges/?$ /blog/autonomous-vs-affiliated-colleges-maharashtra/ [R=301,L]
+  RewriteRule ^blog/autonomous-vs-affiliated-colleges/?$ /blog/autonomous-vs-affiliated-colleges-maharashtra/ [R=301,L]
+  RewriteRule ^blog/placement-records/?$ /blog/highest-paying-engineering-branches/ [R=301,L]
+  RewriteRule ^blog/top-engineering-colleges-in-pune/?$ /blog/top-engineering-colleges-in-pune-2026/ [R=301,L]
+
+  # Redirect deleted predictor blog to tool
+  RewriteRule ^blog/predictor-2026/?$ /predictor/ [R=301,L]
+
+  # Serve real files and directories normally. Missing URLs should remain 404.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+</IfModule>

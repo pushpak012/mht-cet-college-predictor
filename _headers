@@ -1,0 +1,26 @@
+/images/favicon.ico
+  Cache-Control: public, max-age=86400
+  Content-Type: image/x-icon
+
+/images/favicon-48x48.png
+  Cache-Control: public, max-age=86400
+  Content-Type: image/png
+
+/images/favicon-96x96.png
+  Cache-Control: public, max-age=86400
+  Content-Type: image/png
+
+/images/favicon-144x144.png
+  Cache-Control: public, max-age=86400
+  Content-Type: image/png
+
+/images/logo.png
+  Cache-Control: public, max-age=86400
+  Content-Type: image/png
+
+/images/apple-touch-icon.png
+  Cache-Control: public, max-age=86400
+  Content-Type: image/png
+
+  https://predictcollege.pages.dev/*
+    X-Robots-Tag: noindex

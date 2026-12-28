@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ══ PRIMARY SEO ══ -->
+  <title>What Python Projects Should I Build to Get a Data Science Job? (2026 Guide) | PredictCollege</title>
+  <meta name="description" content="Not sure which Python projects will actually get you a data science job? We break down exactly what recruiters look for — beginner to advanced projects, tools to use, GitHub tips, and a project roadmap by experience level. Stop building the wrong things." />
+  <meta name="keywords" content="python projects for data science job, data science portfolio projects python, python data science projects for beginners, best python projects for data science, data science projects github, machine learning projects for job, data science project ideas 2026" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://predictcollege.in/blog/python-projects-data-science-job/" />
+  <meta name="author" content="PredictCollege Editorial Team" />
+  <meta name="article:published_time" content="2025-05-17T09:00:00+05:30" />
+  <meta name="article:modified_time" content="2025-05-17T09:00:00+05:30" />
+
+  <!-- ══ OPEN GRAPH ══ -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Python Projects Should I Build to Get a Data Science Job? (2026)" />
+  <meta property="og:description" content="Beginner to advanced Python project roadmap for data science — with real tools, GitHub presentation tips, and exactly what hiring managers look for in a portfolio." />
+  <meta property="og:url" content="https://predictcollege.in/blog/python-projects-data-science-job/" />
+  <meta property="og:site_name" content="PredictCollege" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://predictcollege.in/images/python-projects-data-science-og.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:author" content="https://predictcollege.in/team/" />
+  <meta property="article:section" content="Data Science Career" />
+  <meta property="article:tag" content="Python" />
+  <meta property="article:tag" content="Data Science" />
+  <meta property="article:tag" content="Portfolio Projects" />
+  <meta property="article:tag" content="Machine Learning" />
+
+  <!-- ══ TWITTER ══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PredictCollege" />
+  <meta name="twitter:title" content="Python Projects to Get a Data Science Job — The Real List (2026)" />
+  <meta name="twitter:description" content="Stop building Titanic survival models. Here's exactly what Python projects actually impress data science recruiters in 2026." />
+  <meta name="twitter:image" content="https://predictcollege.in/images/python-projects-data-science-og.webp" />
+
+  <!-- ══ SCHEMA: WEBPAGE ══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "What Python Projects Should I Build to Get a Data Science Job?",
+    "url": "https://predictcollege.in/blog/python-projects-data-science-job/",
+    "description": "A project roadmap for aspiring data scientists — beginner to advanced Python projects, tools, GitHub tips, and what hiring managers actually look for.",
+    "inLanguage": "en-IN",
+    "isPartOf": { "@type": "WebSite", "name": "PredictCollege", "url": "https://predictcollege.in" },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home",                 "item": "https://predictcollege.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog",                 "item": "https://predictcollege.in/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Data Science Career",  "item": "https://predictcollege.in/blog/data-science/" },
+        { "@type": "ListItem", "position": 4, "name": "Python Projects for Data Science Job", "item": "https://predictcollege.in/blog/python-projects-data-science-job/" }
+      ]
+    }
+  }
+  </script>
+
+  <!-- ══ SCHEMA: ARTICLE ══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What Python Projects Should I Build to Get a Data Science Job?",
+    "description": "A complete project roadmap — beginner to advanced Python projects that impress data science recruiters, with tools, GitHub tips, and real hiring insight.",
+    "image": "https://predictcollege.in/images/python-projects-data-science-og.webp",
+    "datePublished": "2025-05-17T09:00:00+05:30",
+    "dateModified": "2025-05-17T09:00:00+05:30",
+    "author": { "@type": "Person", "name": "Rohan Mehta", "url": "https://predictcollege.in/team/rohan-mehta/" },
+    "publisher": {
+      "@type": "Organization", "name": "PredictCollege", "url": "https://predictcollege.in",
+      "logo": { "@type": "ImageObject", "url": "https://predictcollege.in/images/logo.png" }
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://predictcollege.in/blog/python-projects-data-science-job/" },
+    "articleSection": "Data Science Career",
+    "keywords": ["python projects data science", "data science portfolio", "machine learning projects", "data science job 2026"],
+    "wordCount": 3400
+  }
+  </script>
+
+  <!-- ══ SCHEMA: FAQ ══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many Python projects do I need to get a data science job?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quality beats quantity every time. Three to five well-documented, end-to-end projects with clear problem statements, proper EDA, model selection rationale, and deployed outputs will outperform a GitHub with twenty unfinished notebooks. Most recruiters spend less than 3 minutes per GitHub profile — make every project count."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I build machine learning projects or data analysis projects for a data science job?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. A strong data science portfolio includes at least one solid EDA and storytelling project (shows data fluency), one or two machine learning projects with model evaluation and deployment, and ideally one real-world dataset project from a domain relevant to your target industry. Pure ML without good data understanding is a red flag for experienced interviewers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What Python libraries should I use in data science projects?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Core libraries every project should demonstrate: Pandas and NumPy for data manipulation, Matplotlib and Seaborn for visualization, Scikit-learn for classical ML, and either Flask or Streamlit for deployment. For advanced roles, add XGBoost/LightGBM, SQL integration, and exposure to TensorFlow or PyTorch for deep learning tasks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the Titanic dataset good enough for a data science project portfolio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No — at least not as a standalone project. Every recruiter has seen hundreds of Titanic notebooks. It is a fine learning exercise, but it should not be in your portfolio as a primary project. Use real, less-common datasets from Kaggle, government open data portals, or scrape your own data to show genuine initiative and problem-solving."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to deploy my data science projects to get a job?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not all of them, but at least one deployed project (even a simple Streamlit app) signals that you understand the full pipeline from raw data to usable output. Deployment sets you apart from candidates who only know Jupyter notebooks. It also gives interviewers something live to interact with — which is far more memorable than a static notebook."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What domain should my data science projects be in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Match your projects to your target industry. Applying to fintech? Build a credit risk or fraud detection model. Healthcare? Build a disease prediction or patient readmission model. E-commerce? Build a recommendation system or churn predictor. Domain-specific projects demonstrate that you can apply data science to real business problems — which is exactly what companies hire for."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ══ SCHEMA: ITEMLIST (Projects) ══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Best Python Projects for a Data Science Job",
+    "description": "A curated list of Python data science projects recommended for building a job-ready portfolio, from beginner to advanced level.",
+    "numberOfItems": 12,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1,  "name": "Exploratory Data Analysis (EDA) on a Real Dataset" },
+      { "@type": "ListItem", "position": 2,  "name": "Customer Churn Prediction" },
+      { "@type": "ListItem", "position": 3,  "name": "House Price Prediction with Feature Engineering" },
+      { "@type": "ListItem", "position": 4,  "name": "Sentiment Analysis on Social Media Data" },
+      { "@type": "ListItem", "position": 5,  "name": "Credit Card Fraud Detection" },
+      { "@type": "ListItem", "position": 6,  "name": "Movie / Product Recommendation System" },
+      { "@type": "ListItem", "position": 7,  "name": "Time Series Forecasting (Sales / Stock / Weather)" },
+      { "@type": "ListItem", "position": 8,  "name": "End-to-End ML Pipeline with MLflow" },
+      { "@type": "ListItem", "position": 9,  "name": "NLP Text Classifier with Deployment" },
+      { "@type": "ListItem", "position": 10, "name": "SQL + Python Data Analysis Dashboard" },
+      { "@type": "ListItem", "position": 11, "name": "Image Classification with CNNs" },
+      { "@type": "ListItem", "position": 12, "name": "LLM-Powered Q&A App (RAG Pipeline)" }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ── HERO ── */
+    .featured-image{position:relative;width:100%;max-width:1200px;margin:30px auto;border-radius:24px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.22)}
+    .featured-image__img{width:100%;display:block;height:auto;object-fit:cover}
+    .featured-image__overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,15,40,.92) 5%,rgba(10,15,40,.45) 50%,rgba(0,0,0,.05) 100%)}
+    .featured-image__content{position:absolute;left:40px;bottom:40px;z-index:2;max-width:700px}
+    .featured-image__tag{display:inline-block;padding:8px 16px;border-radius:40px;background:rgba(99,255,132,.12);border:1px solid rgba(99,255,132,.4);backdrop-filter:blur(8px);color:#63ff84;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+    .featured-image__title{font-size:clamp(1.9rem,4.5vw,4rem);line-height:1.08;font-weight:900;color:#fff;margin-bottom:16px;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+    .featured-image__title span{color:#63ff84}
+    .featured-image__desc{font-size:1rem;line-height:1.7;color:rgba(255,255,255,.84);margin-bottom:24px;max-width:620px}
+    .featured-image__meta{display:flex;flex-wrap:wrap;gap:12px}
+    .featured-image__pill{padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);color:#fff;font-size:.84rem;font-weight:600}
+    @media(max-width:768px){.featured-image{border-radius:18px}.featured-image__content{left:20px;right:20px;bottom:20px}.featured-image__title{font-size:2rem}.featured-image__desc{font-size:.9rem}.featured-image__pill{font-size:.75rem;padding:8px 12px}}
+
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f8f9fa;color:#1a1a2e;line-height:1.8}
+
+    /* BREADCRUMB */
+    .breadcrumb-wrap{max-width:800px;margin:0 auto;padding:16px 20px 0}
+    .breadcrumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;list-style:none;font-size:13px;color:#999}
+    .breadcrumb li+li::before{content:"›";margin-right:6px;color:#ccc}
+    .breadcrumb a{color:#d4450c;text-decoration:none}
+    .breadcrumb a:hover{text-decoration:underline}
+    .breadcrumb li:last-child{color:#555;font-weight:600}
+
+    .wrap{max-width:800px;margin:0 auto;padding:32px 20px}
+    .back{display:inline-block;margin-bottom:24px;color:#d4450c;text-decoration:none;font-weight:600;font-size:15px}
+    .back:hover{text-decoration:underline}
+    h1{font-size:34px;margin-bottom:10px;color:#1a1a2e;line-height:1.3}
+    .meta{font-size:13px;color:#888;display:block;margin-bottom:24px}
+    h2{font-size:22px;margin:36px 0 14px;color:#1a1a2e;border-left:4px solid #d4450c;padding-left:12px}
+    h3{font-size:17px;margin:18px 0 8px;color:#333}
+    p{margin-bottom:15px;font-size:15px}
+    ul,ol{margin:0 0 14px 24px}
+    li{margin-bottom:8px;font-size:15px}
+    code{background:#f0f0f0;border-radius:4px;padding:2px 7px;font-family:'SFMono-Regular',Consolas,monospace;font-size:13px;color:#d4450c}
+    pre{background:#1a1a2e;color:#e0e0e0;border-radius:12px;padding:18px 20px;font-family:'SFMono-Regular',Consolas,monospace;font-size:13px;line-height:1.7;overflow-x:auto;margin:16px 0}
+    pre .kw{color:#63ff84}
+    pre .st{color:#ffcc66}
+    pre .cm{color:#888}
+
+    table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+    th{background:#fff3ed;padding:10px 12px;text-align:left;border:1px solid #f0ddd5;font-weight:700;color:#1a1a2e}
+    td{padding:10px 12px;border:1px solid #eee}
+    tr:nth-child(even) td{background:#fafafa}
+
+    /* stat grid */
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+    .stat-box{background:#fff;border:1px solid #eee;border-radius:10px;padding:12px;text-align:center}
+    .stat-box .val{font-size:22px;font-weight:800;color:#d4450c}
+    .stat-box .lbl{font-size:11px;color:#888;font-weight:600;text-transform:uppercase}
+
+    /* callout boxes */
+    .tip-box{background:#f0faf0;border-left:4px solid #2e7d32;padding:15px 18px;border-radius:0 10px 10px 0;margin:22px 0}
+    .warn-box{background:#fff8e1;border-left:4px solid #f59e0b;padding:15px 18px;border-radius:0 10px 10px 0;margin:22px 0}
+    .danger-box{background:#fff0f0;border-left:4px solid #d4450c;padding:15px 18px;border-radius:0 10px 10px 0;margin:22px 0}
+    .info-box{background:#e8f4fd;border-left:4px solid #1976d2;padding:15px 18px;border-radius:0 10px 10px 0;margin:22px 0}
+
+    /* project cards */
+    .project-card{background:#fff;border:1px solid #eee;border-radius:16px;padding:22px 24px;margin:20px 0;position:relative;overflow:hidden}
+    .project-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px}
+    .project-card.beginner::before{background:#2e7d32}
+    .project-card.intermediate::before{background:#f59e0b}
+    .project-card.advanced::before{background:#d4450c}
+    .project-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+    .project-title{font-size:17px;font-weight:700;color:#1a1a2e}
+    .level-badge{display:inline-block;font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;white-space:nowrap;flex-shrink:0}
+    .badge-beginner{background:#e8f5e9;color:#2e7d32}
+    .badge-intermediate{background:#fff8e1;color:#e65100}
+    .badge-advanced{background:#ffebee;color:#c62828}
+    .project-desc{font-size:14px;color:#444;margin-bottom:12px;line-height:1.6}
+    .tool-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+    .tool-chip{background:#f5f5f5;border:1px solid #e0e0e0;border-radius:20px;padding:3px 11px;font-size:12px;font-weight:600;color:#555}
+    .tool-chip.highlight{background:#fff3ed;border-color:#f0ddd5;color:#d4450c}
+    .project-why{font-size:13px;color:#2e7d32;font-weight:600;background:#f0faf0;border-radius:8px;padding:8px 12px}
+
+    /* roadmap levels */
+    .roadmap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:22px 0}
+    .road-col{background:#fff;border:1px solid #eee;border-radius:14px;padding:18px;border-top:4px solid #ccc}
+    .road-col.b{border-top-color:#2e7d32}
+    .road-col.i{border-top-color:#f59e0b}
+    .road-col.a{border-top-color:#d4450c}
+    .road-col h4{font-size:14px;font-weight:700;margin:0 0 10px;color:#1a1a2e}
+    .road-col ul{margin:0 0 0 16px}
+    .road-col li{font-size:13px;color:#555;margin-bottom:5px;line-height:1.4}
+
+    /* stack pills */
+    .stack-section{background:#1a1a2e;border-radius:14px;padding:20px 24px;margin:22px 0}
+    .stack-section h3{color:#63ff84;margin:0 0 14px;font-size:16px}
+    .stack-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .stack-item{background:rgba(255,255,255,.06);border-radius:10px;padding:12px 14px}
+    .stack-item h5{color:#fff;font-size:13px;margin:0 0 6px}
+    .stack-item p{color:rgba(255,255,255,.6);font-size:12px;margin:0;line-height:1.5}
+
+    /* github checklist */
+    .gh-list{list-style:none;margin:0;padding:0}
+    .gh-list li{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid #f0f0f0;font-size:14px}
+    .gh-list li:last-child{border-bottom:none}
+    .gh-icon{width:22px;height:22px;border-radius:50%;background:#1a1a2e;color:#63ff84;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+
+    /* recruiter table */
+    td.yes{color:#2e7d32;font-weight:700}
+    td.no{color:#c62828;font-weight:700}
+    td.meh{color:#e65100;font-weight:600}
+
+    /* toc */
+    .toc{background:#fff;border:1px solid #eee;border-radius:14px;padding:20px 24px;margin:24px 0}
+    .toc h4{margin-bottom:12px;font-size:15px;color:#888;text-transform:uppercase;letter-spacing:.06em}
+    .toc ol{margin:0 0 0 18px}
+    .toc li{margin-bottom:6px}
+    .toc a{color:#d4450c;text-decoration:none;font-size:14px;font-weight:500}
+    .toc a:hover{text-decoration:underline}
+
+    /* verdict */
+    .verdict-card{background:linear-gradient(135deg,#0a0f28 0%,#1a2444 100%);border-radius:16px;padding:28px;margin:28px 0;color:#fff}
+    .verdict-card h3{color:#63ff84;margin:0 0 14px;font-size:19px}
+    .verdict-card p{color:rgba(255,255,255,.85);margin-bottom:10px;font-size:15px}
+    .verdict-card ul{margin:0 0 0 20px}
+    .verdict-card li{color:rgba(255,255,255,.8);margin-bottom:7px;font-size:14px}
+
+    /* faq */
+    .faq-item{border:1px solid #eee;border-radius:10px;padding:16px 18px;margin-bottom:10px;background:#fff}
+    .faq-item strong{display:block;margin-bottom:8px;color:#1a1a2e}
+
+    /* author */
+    .author-box{display:flex;gap:16px;padding:20px;margin:32px 0;background:#fff;border:1px solid #eee;border-radius:14px;align-items:center}
+    .author-avatar{width:56px;height:56px;border-radius:50%;background:#d4450c;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:700;flex-shrink:0}
+
+    /* related */
+    .related{background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;margin-top:32px}
+    .related a{display:block;padding:8px 0;color:#d4450c;text-decoration:none;border-bottom:1px solid #f5f5f5}
+    .related a:last-child{border-bottom:none}
+    .related a:hover{text-decoration:underline}
+
+    @media(max-width:640px){
+      .stats{grid-template-columns:1fr 1fr}
+      .roadmap{grid-template-columns:1fr}
+      .stack-grid{grid-template-columns:1fr}
+      table{display:block;overflow-x:auto}
+      .author-box{flex-direction:column;text-align:center}
+      .project-header{flex-direction:column;gap:6px}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ BREADCRUMB ══ -->
+<nav class="breadcrumb-wrap" aria-label="Breadcrumb">
+  <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://predictcollege.in/"><span itemprop="name">Home</span></a>
+      <meta itemprop="position" content="1" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://predictcollege.in/blog/"><span itemprop="name">Blog</span></a>
+      <meta itemprop="position" content="2" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://predictcollege.in/blog/data-science/"><span itemprop="name">Data Science Career</span></a>
+      <meta itemprop="position" content="3" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <span itemprop="name">Python Projects for a Data Science Job</span>
+      <meta itemprop="position" content="4" />
+    </li>
+  </ol>
+</nav>
+
+<!-- ══ HERO ══ -->
+<div class="featured-image">
+  <img
+    class="featured-image__img"
+    src="https://predictcollege.in/images/python-projects-data-science-og.webp"
+    alt="Developer building Python data science projects for a job portfolio"
+    width="1200" height="600" loading="eager"
+  />
+  <div class="featured-image__overlay"></div>
+  <div class="featured-image__content">
+    <span class="featured-image__tag">Data Science Career 2026</span>
+    <h1 class="featured-image__title">What <span>Python Projects</span> Should I Build to Get a Data Science Job?</h1>
+    <p class="featured-image__desc">Stop building Titanic survival models that every recruiter has seen a thousand times. Here's the project roadmap that actually gets you hired.</p>
+    <div class="featured-image__meta">
+      <span class="featured-image__pill">📅 Updated May 2026</span>
+      <span class="featured-image__pill">⏱ 14-min read</span>
+      <span class="featured-image__pill">🐍 Python · ML · Portfolio</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ARTICLE ══ -->
+<div class="wrap">
+
+  <a href="https://predictcollege.in/blog/data-science/" class="back">← Back to Data Science Career</a>
+
+  <h1>What Python Projects Should I Build to Get a Data Science Job?</h1>
+  <span class="meta">By <strong>Rohan Mehta</strong> · May 17, 2026 · 14-min read · Data Science Career</span>
+
+  <p>You've finished your Python basics. You know what a DataFrame is. You've watched a dozen tutorials. And now you're staring at a blank Jupyter notebook wondering: <em>What should I actually build?</em></p>
+  <p>This guide is the answer — not a vague "build something you're passionate about" answer, but a specific, level-by-level roadmap of projects that data science hiring managers actually care about, the tools each one should demonstrate, and exactly why each project earns you a closer look.</p>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-box">
+      <div class="val">3–5</div>
+      <div class="lbl">Projects needed in your portfolio</div>
+    </div>
+    <div class="stat-box">
+      <div class="val">&lt;3 min</div>
+      <div class="lbl">Time recruiters spend on your GitHub</div>
+    </div>
+    <div class="stat-box">
+      <div class="val">1</div>
+      <div class="lbl">Deployed project minimum</div>
+    </div>
+    <div class="stat-box">
+      <div class="val">0</div>
+      <div class="lbl">Titanic models that impress anyone</div>
+    </div>
+  </div>
+
+  <!-- TOC -->
+  <div class="toc">
+    <h4>In This Article</h4>
+    <ol>
+      <li><a href="#what-recruiters-want">What Data Science Recruiters Actually Look For</a></li>
+      <li><a href="#roadmap">Project Roadmap by Level</a></li>
+      <li><a href="#beginner">Beginner Projects (0–3 months exp.)</a></li>
+      <li><a href="#intermediate">Intermediate Projects (3–9 months exp.)</a></li>
+      <li><a href="#advanced">Advanced Projects (9+ months exp.)</a></li>
+      <li><a href="#stack">The Python Stack You Must Know</a></li>
+      <li><a href="#github">How to Present Projects on GitHub</a></li>
+      <li><a href="#domain">Matching Projects to Your Target Industry</a></li>
+      <li><a href="#mistakes">Projects That Waste Your Time</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ol>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2 id="what-recruiters-want">What Data Science Recruiters Actually Look For</h2>
+  <p>Before we talk projects, understand what you're trying to prove. A recruiter reviewing your portfolio is asking five questions:</p>
+  <ul>
+    <li><strong>Can you frame a real problem?</strong> Not just run a model, but articulate what question you're answering and why it matters.</li>
+    <li><strong>Do you understand your data?</strong> EDA, data quality checks, feature understanding — the grunt work that separates real practitioners from tutorial followers.</li>
+    <li><strong>Can you choose and justify the right model?</strong> Not just "I tried Random Forest" — but why, compared to what alternatives, evaluated how.</li>
+    <li><strong>Can you communicate findings clearly?</strong> Visualisations, narratives, clean notebooks. Data science is communication, not just computation.</li>
+    <li><strong>Can you take it to production?</strong> Even a basic Streamlit app or Flask endpoint shows you understand the full pipeline.</li>
+  </ul>
+
+  <div class="warn-box">
+    <strong>⚠️ The tutorial trap:</strong> Running a pre-written notebook with a different dataset is not a project. Changing column names in someone else's code is not a project. Recruiters can tell the difference instantly. Every project in your portfolio must show <em>your</em> decisions — about the problem, the data, the model, and the interpretation.
+  </div>
+
+  <!-- SECTION 2 — ROADMAP -->
+  <h2 id="roadmap">Project Roadmap by Experience Level</h2>
+  <p>Build in this sequence. Don't skip levels — each stage teaches you something the next one assumes you already know.</p>
+
+  <div class="roadmap">
+    <div class="road-col b">
+      <h4>🟢 Beginner (0–3 months)</h4>
+      <ul>
+        <li>Real-world EDA with storytelling</li>
+        <li>Regression: house / salary prediction</li>
+        <li>Classification: churn or loan default</li>
+      </ul>
+    </div>
+    <div class="road-col i">
+      <h4>🟡 Intermediate (3–9 months)</h4>
+      <ul>
+        <li>Sentiment analysis with NLP</li>
+        <li>Recommendation system</li>
+        <li>Time series forecasting</li>
+        <li>SQL + Python dashboard</li>
+      </ul>
+    </div>
+    <div class="road-col a">
+      <h4>🔴 Advanced (9+ months)</h4>
+      <ul>
+        <li>End-to-end ML pipeline + MLflow</li>
+        <li>Image classifier with CNN</li>
+        <li>Fraud detection (imbalanced data)</li>
+        <li>LLM / RAG-powered app</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION 3 — BEGINNER -->
+  <h2 id="beginner">Beginner Projects — Build These First</h2>
+
+  <div class="project-card beginner">
+    <div class="project-header">
+      <span class="project-title">1. Exploratory Data Analysis on a Real, Messy Dataset</span>
+      <span class="level-badge badge-beginner">Beginner</span>
+    </div>
+    <p class="project-desc">Pick a raw, imperfect dataset — government open data, a Kaggle dataset outside the top-10 most popular, or your own scraped data. Write a complete EDA: missing value analysis, distribution plots, outlier detection, correlation heatmaps, and a written story summarising what the data tells you. The output is a clean, well-commented notebook with a narrative — not just code.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">Pandas</span>
+      <span class="tool-chip highlight">Matplotlib</span>
+      <span class="tool-chip highlight">Seaborn</span>
+      <span class="tool-chip">NumPy</span>
+      <span class="tool-chip">Jupyter</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Shows data intuition and communication — the two most undervalued skills at the entry level. Most beginners skip EDA. Doing it well instantly stands out.</div>
+  </div>
+
+  <div class="project-card beginner">
+    <div class="project-header">
+      <span class="project-title">2. Customer Churn Prediction</span>
+      <span class="level-badge badge-beginner">Beginner</span>
+    </div>
+    <p class="project-desc">Use a telecom or SaaS churn dataset (e.g. IBM Telco dataset from Kaggle). Build a binary classifier that predicts whether a customer will leave. Go beyond accuracy — use confusion matrix, precision-recall, ROC-AUC, and explain which features drive churn and why. Add a brief business interpretation: "If the company acts on customers with churn probability above 0.7, it retains X% more revenue."</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">Scikit-learn</span>
+      <span class="tool-chip highlight">Pandas</span>
+      <span class="tool-chip">Logistic Regression</span>
+      <span class="tool-chip">Random Forest</span>
+      <span class="tool-chip">Seaborn</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Churn prediction is one of the most common real business problems. It shows you can translate a model output into a business decision — not just produce a number.</div>
+  </div>
+
+  <div class="project-card beginner">
+    <div class="project-header">
+      <span class="project-title">3. House Price Prediction with Feature Engineering</span>
+      <span class="level-badge badge-beginner">Beginner</span>
+    </div>
+    <p class="project-desc">Use the Ames Housing dataset (more complex than Boston Housing, which is deprecated). The goal isn't just to run Linear Regression — it's to show your feature engineering thinking. Create new features (price per sq ft, neighbourhood ranking, age of house), handle skewed distributions with log transforms, compare at least 3 models, and visualise feature importances clearly.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">Scikit-learn</span>
+      <span class="tool-chip highlight">Pandas</span>
+      <span class="tool-chip">XGBoost</span>
+      <span class="tool-chip">Feature Engineering</span>
+      <span class="tool-chip">Cross-validation</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Feature engineering is where data science jobs are actually won. Showing you can create meaningful features — not just pass raw columns into a model — is a significant differentiator.</div>
+  </div>
+
+  <!-- SECTION 4 — INTERMEDIATE -->
+  <h2 id="intermediate">Intermediate Projects — Add These Next</h2>
+
+  <div class="project-card intermediate">
+    <div class="project-header">
+      <span class="project-title">4. Sentiment Analysis on Real Social / Review Data</span>
+      <span class="level-badge badge-intermediate">Intermediate</span>
+    </div>
+    <p class="project-desc">Scrape product reviews from Amazon or app store reviews using <code>BeautifulSoup</code> or an API, then build a sentiment classifier. Go beyond positive/negative — include neutral, and try aspect-based sentiment (e.g. "battery life is bad" → negative sentiment on the 'battery' aspect). Deploy the model as a simple Streamlit app where users can type a review and get a sentiment score instantly.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">NLTK / spaCy</span>
+      <span class="tool-chip highlight">Streamlit</span>
+      <span class="tool-chip highlight">Scikit-learn</span>
+      <span class="tool-chip">BeautifulSoup</span>
+      <span class="tool-chip">TF-IDF</span>
+      <span class="tool-chip">HuggingFace</span>
+    </div>
+    <div class="project-why">✅ Why it matters: NLP skills are in high demand. Adding a live Streamlit deployment makes this interactive for interviewers — they can actually try it, which is far more memorable than a static notebook.</div>
+  </div>
+
+  <div class="project-card intermediate">
+    <div class="project-header">
+      <span class="project-title">5. Movie or Product Recommendation System</span>
+      <span class="level-badge badge-intermediate">Intermediate</span>
+    </div>
+    <p class="project-desc">Build both a collaborative filtering (user-item matrix) and a content-based filtering approach, then compare them. Use the MovieLens dataset or a public e-commerce review dataset. Implement a hybrid approach as a bonus. Build a simple UI where a user can input a movie/product name and get recommendations. Discuss cold-start problems and how you'd solve them in production.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">Surprise / implicit</span>
+      <span class="tool-chip highlight">Pandas</span>
+      <span class="tool-chip">Cosine Similarity</span>
+      <span class="tool-chip">Matrix Factorisation</span>
+      <span class="tool-chip">Streamlit</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Recommendation systems power Netflix, Amazon, and Spotify. Showing you understand the underlying maths — not just a library call — signals real competence.</div>
+  </div>
+
+  <div class="project-card intermediate">
+    <div class="project-header">
+      <span class="project-title">6. Time Series Forecasting — Sales, Traffic, or Weather</span>
+      <span class="level-badge badge-intermediate">Intermediate</span>
+    </div>
+    <p class="project-desc">Use a publicly available time series dataset (Walmart sales, airline passenger data, or a public API like Open-Meteo for weather). Implement classical decomposition (trend, seasonality, residuals), then model with ARIMA/SARIMA, and compare against Facebook Prophet. Show your understanding of stationarity, ACF/PACF plots, and model diagnostics. Include a confidence interval in your forecast visualisation.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">Prophet</span>
+      <span class="tool-chip highlight">statsmodels</span>
+      <span class="tool-chip">ARIMA</span>
+      <span class="tool-chip">Plotly</span>
+      <span class="tool-chip">Pandas</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Almost every business has time-indexed data — sales, traffic, inventory, demand. Time series is one of the most requested data science skills in job descriptions.</div>
+  </div>
+
+  <div class="project-card intermediate">
+    <div class="project-header">
+      <span class="project-title">7. SQL + Python End-to-End Analysis Dashboard</span>
+      <span class="level-badge badge-intermediate">Intermediate</span>
+    </div>
+    <p class="project-desc">Load a relational dataset (e.g. Northwind or a public e-commerce database) into PostgreSQL or SQLite. Write complex SQL queries (CTEs, window functions, subqueries) to extract KPIs, then pull results into Python and build an interactive dashboard with Plotly Dash or Streamlit. The key is showing the full pipeline: database → SQL → Python → visualisation — not just Python alone.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">SQL (PostgreSQL)</span>
+      <span class="tool-chip highlight">Plotly / Dash</span>
+      <span class="tool-chip highlight">SQLAlchemy</span>
+      <span class="tool-chip">Pandas</span>
+      <span class="tool-chip">Streamlit</span>
+    </div>
+    <div class="project-why">✅ Why it matters: 90%+ of data science job descriptions ask for SQL. Most candidates say they know SQL — this project proves it with something tangible.</div>
+  </div>
+
+  <!-- SECTION 5 — ADVANCED -->
+  <h2 id="advanced">Advanced Projects — Make the Shortlist</h2>
+
+  <div class="project-card advanced">
+    <div class="project-header">
+      <span class="project-title">8. End-to-End ML Pipeline with MLflow + CI/CD</span>
+      <span class="level-badge badge-advanced">Advanced</span>
+    </div>
+    <p class="project-desc">Take any classification or regression problem and build it as a proper ML pipeline: data ingestion → preprocessing → feature engineering → model training → evaluation → model registry. Use MLflow to track experiments, log metrics, and version models. Add a basic CI/CD step with GitHub Actions that retrains and re-evaluates the model on any code push. Deploy the final model as a REST API with FastAPI.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">MLflow</span>
+      <span class="tool-chip highlight">FastAPI</span>
+      <span class="tool-chip highlight">GitHub Actions</span>
+      <span class="tool-chip">Scikit-learn</span>
+      <span class="tool-chip">Docker</span>
+      <span class="tool-chip">Pandas</span>
+    </div>
+    <div class="project-why">✅ Why it matters: This is what separates data scientists from ML engineers — and most companies want both in one person. Showing MLOps awareness immediately puts you in the top 10% of candidates.</div>
+  </div>
+
+  <div class="project-card advanced">
+    <div class="project-header">
+      <span class="project-title">9. Credit Card Fraud Detection — Imbalanced Dataset Problem</span>
+      <span class="level-badge badge-advanced">Advanced</span>
+    </div>
+    <p class="project-desc">Use the public credit card fraud dataset (highly imbalanced — 99.8% legitimate, 0.2% fraud). Show exactly how naive accuracy is useless here. Implement SMOTE, class weighting, and threshold tuning. Compare models on precision-recall AUC rather than ROC-AUC. Discuss the real-world trade-off: higher recall means catching more fraud but also flagging more legitimate transactions — how does a business decide where to set the threshold?</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">imbalanced-learn</span>
+      <span class="tool-chip highlight">XGBoost</span>
+      <span class="tool-chip">SMOTE</span>
+      <span class="tool-chip">Scikit-learn</span>
+      <span class="tool-chip">Precision-Recall</span>
+    </div>
+    <div class="project-why">✅ Why it matters: Imbalanced data is the norm in real-world ML (fraud, disease, churn, rare events). Showing you know how to handle it — and can explain the business trade-offs — is a massive signal of maturity.</div>
+  </div>
+
+  <div class="project-card advanced">
+    <div class="project-header">
+      <span class="project-title">10. LLM-Powered Q&amp;A App — RAG Pipeline</span>
+      <span class="level-badge badge-advanced">Advanced</span>
+    </div>
+    <p class="project-desc">Build a Retrieval-Augmented Generation (RAG) application using a public document corpus (research papers, a company's annual reports, Wikipedia exports). Chunk and embed documents using sentence-transformers, store in a vector database (ChromaDB or FAISS), and connect to an open-source LLM (via HuggingFace or Ollama locally). Build a Streamlit interface where users ask natural language questions and the app retrieves relevant chunks and generates a grounded answer.</p>
+    <div class="tool-list">
+      <span class="tool-chip highlight">LangChain / LlamaIndex</span>
+      <span class="tool-chip highlight">ChromaDB / FAISS</span>
+      <span class="tool-chip highlight">HuggingFace</span>
+      <span class="tool-chip">Sentence Transformers</span>
+      <span class="tool-chip">Streamlit</span>
+    </div>
+    <div class="project-why">✅ Why it matters: RAG and LLM integration is the single hottest skill in data science hiring in 2025–26. One working RAG app in your portfolio signals that you're current, not behind.</div>
+  </div>
+
+  <!-- SECTION 6 — STACK -->
+  <h2 id="stack">The Python Stack You Must Know</h2>
+  <p>Every project should progressively build your command of these libraries. Don't try to learn them all at once — learn each one in the context of a project.</p>
+
+  <div class="stack-section">
+    <h3>🐍 Core Data Science Stack</h3>
+    <div class="stack-grid">
+      <div class="stack-item">
+        <h5>Data Manipulation</h5>
+        <p>Pandas, NumPy — non-negotiable. You should be able to write complex groupby, merge, reshape and window operations without googling every line.</p>
+      </div>
+      <div class="stack-item">
+        <h5>Visualisation</h5>
+        <p>Matplotlib + Seaborn for static plots. Plotly for interactive charts. One of these must appear in every project — a notebook with no visuals is a red flag.</p>
+      </div>
+      <div class="stack-item">
+        <h5>Machine Learning</h5>
+        <p>Scikit-learn as the foundation. XGBoost / LightGBM for tree-based models. Understand pipelines, cross-validation, and hyperparameter tuning — not just model.fit().</p>
+      </div>
+      <div class="stack-item">
+        <h5>NLP</h5>
+        <p>NLTK for basics, spaCy for production NLP, HuggingFace Transformers for state-of-the-art models. Know TF-IDF, word embeddings, and at least one transformer model.</p>
+      </div>
+      <div class="stack-item">
+        <h5>Deployment</h5>
+        <p>Streamlit for quick demos. FastAPI for REST APIs. Docker for containerisation. Even one deployed project is worth ten static notebooks in an interview.</p>
+      </div>
+      <div class="stack-item">
+        <h5>Databases & SQL</h5>
+        <p>PostgreSQL or SQLite with SQLAlchemy. Window functions, CTEs, joins. SQL fluency is tested in almost every data science interview — treat it as seriously as Python.</p>
+      </div>
+      <div class="stack-item">
+        <h5>MLOps (advanced)</h5>
+        <p>MLflow for experiment tracking. GitHub Actions for CI/CD. Basic cloud exposure (AWS S3, GCP BigQuery, or Azure ML). Increasingly expected even at mid-level roles.</p>
+      </div>
+      <div class="stack-item">
+        <h5>Deep Learning (advanced)</h5>
+        <p>PyTorch or TensorFlow for image and sequence tasks. LangChain / LlamaIndex for LLM applications. HuggingFace for pre-trained models. One project using these is enough at the entry level.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 7 — GITHUB -->
+  <h2 id="github">How to Present Projects on GitHub — The Recruiter View</h2>
+  <p>A brilliant project with a poor GitHub presentation is an invisible project. Here is what every repository must have:</p>
+
+  <ul class="gh-list">
+    <li><div class="gh-icon">1</div><div><strong>A clear README with a problem statement.</strong> First line: what problem does this solve and for whom? Not "this is a machine learning project" — that tells a recruiter nothing.</div></li>
+    <li><div class="gh-icon">2</div><div><strong>A results summary up top.</strong> Put your key metric right in the README: "Model achieves 94.2% ROC-AUC on test set, outperforming baseline by 11 points." Recruiters scan — lead with impact.</div></li>
+    <li><div class="gh-icon">3</div><div><strong>A clear folder structure.</strong> Separate <code>data/</code>, <code>notebooks/</code>, <code>src/</code>, <code>models/</code>. A flat dump of files signals a beginner immediately.</div></li>
+    <li><div class="gh-icon">4</div><div><strong>A requirements.txt or environment.yml.</strong> If I can't reproduce your project, it effectively doesn't exist. Always include dependency files.</div></li>
+    <li><div class="gh-icon">5</div><div><strong>Clean, commented notebooks.</strong> Use markdown cells between code blocks to explain your thinking. The notebook should read like a technical blog post, not a string of unexplained code cells.</div></li>
+    <li><div class="gh-icon">6</div><div><strong>A live demo link (if deployed).</strong> Link to your Streamlit app, Hugging Face Space, or a recorded Loom walkthrough. Interactive beats static every single time.</div></li>
+    <li><div class="gh-icon">7</div><div><strong>A "Key Insights" section.</strong> What did you learn? What would you do differently? What are the model's limitations? This proves you think critically, not just mechanically.</div></li>
+  </ul>
+
+  <!-- SECTION 8 — DOMAIN -->
+  <h2 id="domain">Matching Projects to Your Target Industry</h2>
+  <p>Generic projects get generic responses. Domain-specific projects get callbacks. Match at least one or two projects to the industry you want to enter:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Target Industry</th>
+        <th>Recommended Project Domain</th>
+        <th>Dataset Sources</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Fintech / Banking</td><td>Credit risk scoring, fraud detection, loan default prediction</td><td>Kaggle, UCI ML Repository, LendingClub</td></tr>
+      <tr><td>E-commerce / Retail</td><td>Customer segmentation (RFM), churn prediction, recommendation engine</td><td>Olist, Instacart, Kaggle retail datasets</td></tr>
+      <tr><td>Healthcare</td><td>Disease prediction, patient readmission, medical image classification</td><td>MIMIC-III, Kaggle health datasets, NIH</td></tr>
+      <tr><td>EdTech</td><td>Student performance prediction, dropout risk, content recommendation</td><td>Open University Learning Analytics Dataset</td></tr>
+      <tr><td>Logistics / Supply Chain</td><td>Demand forecasting, route optimisation, inventory prediction</td><td>Kaggle supply chain datasets, M5 competition</td></tr>
+      <tr><td>Media / Entertainment</td><td>Content recommendation, sentiment on reviews, engagement prediction</td><td>MovieLens, Spotify API, YouTube Data API</td></tr>
+      <tr><td>HR / Talent Analytics</td><td>Employee attrition prediction, resume screening, compensation analysis</td><td>IBM HR Analytics dataset (Kaggle)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <strong>💡 Power move:</strong> Research the company you're applying to before each interview. If they're in fintech, make sure your fraud detection or credit risk project is at the top of your portfolio and GitHub pinned. Tailoring your README introduction to mention the domain you're targeting takes 10 minutes and meaningfully increases recruiter interest.
+  </div>
+
+  <!-- SECTION 9 — AVOID -->
+  <h2 id="mistakes">Projects That Waste Your Time (Or Actively Hurt You)</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Project</th>
+        <th>Recruiter Reaction</th>
+        <th>Better Alternative</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Titanic Survival Prediction</td>
+        <td class="no">Seen it 500 times. Skip.</td>
+        <td>Customer churn or credit default</td>
+      </tr>
+      <tr>
+        <td>MNIST Digit Classifier</td>
+        <td class="no">Tutorial copy. No signal.</td>
+        <td>Custom image dataset (scrape your own)</td>
+      </tr>
+      <tr>
+        <td>Iris Flower Classification</td>
+        <td class="no">Day 1 exercise. Not a portfolio piece.</td>
+        <td>Multi-class product categorisation</td>
+      </tr>
+      <tr>
+        <td>Boston Housing (deprecated)</td>
+        <td class="meh">Outdated dataset with known issues</td>
+        <td>Ames Housing with feature engineering</td>
+      </tr>
+      <tr>
+        <td>Tutorial notebook, different data</td>
+        <td class="no">Obvious copy. Damages credibility.</td>
+        <td>Original problem with your own framing</td>
+      </tr>
+      <tr>
+        <td>10+ unfinished notebooks</td>
+        <td class="no">"Can't complete projects" signal</td>
+        <td>3 polished, complete projects</td>
+      </tr>
+      <tr>
+        <td>Stock price prediction (LSTM)</td>
+        <td class="meh">Overfit, misleading results, cliché</td>
+        <td>Demand or sales forecasting with ARIMA/Prophet</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- VERDICT -->
+  <div class="verdict-card">
+    <h3>🎯 The Portfolio That Gets You Hired</h3>
+    <p>If you build exactly this combination, you will have a portfolio that stands out for entry to mid-level data science roles:</p>
+    <ul>
+      <li><strong>1 strong EDA project</strong> — proves data fluency and communication</li>
+      <li><strong>1 classification project with business interpretation</strong> — churn, fraud, or loan default</li>
+      <li><strong>1 NLP or time series project</strong> — deployed as a Streamlit app</li>
+      <li><strong>1 SQL + Python dashboard</strong> — proves database literacy</li>
+      <li><strong>1 advanced project</strong> — end-to-end pipeline with MLflow, or an LLM/RAG app</li>
+    </ul>
+    <p>Each project should have a clean README, clear metrics, and ideally a live link. Five projects like this will get you more interviews than fifty unfinished Kaggle notebooks ever will.</p>
+  </div>
+
+  <!-- FAQ -->
+  <h2 id="faq">Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <strong>Q: How many Python projects do I need to get a data science job?</strong>
+    <p>Three to five well-documented, end-to-end projects outperform a GitHub with twenty unfinished notebooks every time. Recruiters spend fewer than three minutes on your profile — make each project immediately legible, with a clear problem statement, metrics, and ideally a live demo link.</p>
+  </div>
+
+  <div class="faq-item">
+    <strong>Q: Should I build ML projects or data analysis projects?</strong>
+    <p>Both — and in that order. Start with strong EDA and data storytelling projects to prove data fluency. Then move to classification and regression with model evaluation. Recruiters are suspicious of candidates who can only run models but can't explore and explain data.</p>
+  </div>
+
+  <div class="faq-item">
+    <strong>Q: Is the Titanic dataset good enough for my portfolio?</strong>
+    <p>No — not as a primary portfolio project. Every recruiter has seen hundreds of Titanic notebooks. Use it as a learning exercise, then build something with a real, less-common dataset that shows you picked a problem independently.</p>
+  </div>
+
+  <div class="faq-item">
+    <strong>Q: Do I need to deploy my data science projects?</strong>
+    <p>Not all of them, but at least one deployed project is strongly recommended. Even a simple Streamlit app signals that you understand the end-to-end pipeline beyond Jupyter notebooks — and gives interviewers something live to interact with, which is far more memorable.</p>
+  </div>
+
+  <div class="faq-item">
+    <strong>Q: What Python libraries should every data science project demonstrate?</strong>
+    <p>At minimum: Pandas and NumPy for data manipulation, Matplotlib or Seaborn for visualisation, and Scikit-learn for modelling. For intermediate roles, add XGBoost/LightGBM, SQL integration via SQLAlchemy, and Streamlit for deployment. For advanced roles, include MLflow, FastAPI, and exposure to HuggingFace or LangChain.</p>
+  </div>
+
+  <div class="faq-item">
+    <strong>Q: Should my projects be on Kaggle or GitHub?</strong>
+    <p>Both, ideally. Use Kaggle notebooks for competition work and community visibility. Use GitHub for your primary portfolio — a well-structured repository with a clear README, folder hierarchy, and requirements file signals engineering maturity that a Kaggle notebook alone cannot.</p>
+  </div>
+
+  <!-- AUTHOR -->
+  <div class="author-box">
+    <div class="author-avatar">RM</div>
+    <div>
+      <strong style="display:block;margin-bottom:4px;">Rohan Mehta</strong>
+      <span style="font-size:13px;color:#888;">Data Science Career Coach, PredictCollege · Ex-Data Scientist at a Pune-based fintech · 4+ years of hiring-side experience reviewing data science portfolios · Kaggle Contributor</span>
+    </div>
+  </div>
+
+  <!-- RELATED -->
+  <div class="related">
+    <h3 style="margin-bottom:12px;font-size:16px;">📚 Related Articles</h3>
+    <a href="https://roadmap.sh/ai-data-scientist">Data Science Roadmap 2026 — Complete Learning Path for Beginners</a>
+    <a href="https://predictcollege.in/blog/python-vs-r-for-data-science/">Python vs R for Data Science — Which Should You Learn in 2026?</a>
+    <a href="https://predictcollege.in/blog/data-science-interview-questions-2026/">Top 50 Data Science Interview Questions Asked in 2026</a>
+    <a href="https://predictcollege.in/blog/best-data-science-courses-india/">Best Data Science Courses in India 2026 — Ranked and Reviewed</a>
+    <a href="https://predictcollege.in/blog/machine-learning-vs-data-science-career/">Machine Learning vs Data Science Career — What's the Difference?</a>
+  </div>
+
+</div><!-- /.wrap -->
+</body>
+</html>

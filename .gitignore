@@ -1,0 +1,29 @@
+# Local environment and configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local.php
+
+# Private keys and credential files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Database files, backups, and lead exports
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+*.bak
+*.log
+/backups/
+/exports/
+leads*.csv
+leads*.json
+leads*.xlsx
